@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+php artisan queue:clear database --queue=emails
+php artisan queue:forget 15
+php artisan queue:monitor database:default --max=100
+php artisan queue:prune-batches --hours=48
+php artisan queue:prune-failed --hours=168
+php artisan queue:retry 15
+php artisan queue:retry all
+php artisan queue:retry-batch 10
+php artisan queue:work --once
+php artisan queue:work --max-time=3600
+</body>
+</html>
