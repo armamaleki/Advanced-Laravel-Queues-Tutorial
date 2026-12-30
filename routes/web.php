@@ -29,4 +29,6 @@ Route::get('test-job' , function (){
     return response('ok');
 })->name('test-job');
 
+Route::get('/cart-create' , [\App\Http\Controllers\CartController::class , 'index'])->name('cart.index');
+
 require __DIR__.'/auth.php';
